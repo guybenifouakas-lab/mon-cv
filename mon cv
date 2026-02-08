@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+    <meta charset="UTF-8">
+    <title>CV de Ghyslain Guy Béni</title> 
+    <link rel="stylesheet" href="style.css">
+    <body>
+        <table border="0" style="width:100%">
+
+        
+    <style>
+       
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th colspan="2">
+                <h2>Ghyslain Guy Béni FOUAKAFOUENI</h2>
+                <p>Étudiant & Artiste musicien</p>
+            </th>
+        </tr>
+        <tr>
+            <td style="background-color:black; color:white; text-align:center;">
+                <img src="images/WhatsApp Image 2025-08-01 à 09.01.08_74e0049c.jpg" alt="photo du cv">
+                <h4>Date de naissance</h4><p>04/05/2004</p>
+                <h4>Lieu de naissance</h4><p>Dolisie (Rep. du Congo)</p>
+                <h4>Nationalité</h4><p>Congolaise</p>
+
+                <h4 class="section-title">Qualités</h4>
+                <ul>
+                    <li>Créatif</li>
+                    <li>Esprit d'équipe</li>
+                    <li>Autonome</li>
+                    <li>Leadership</li>
+
+                </ul>
+                <h4 class="section-title">Qualités personnelles</h4>
+                <ul>
+                    <li>Artiste musicien (Rappeur) compositeur</li>
+                    <li>Createur de contenu réseaux sociaux</li>
+                    <li>Parcours professionnels dans le dommaine artistique</li>
+                </ul>
+
+                <h4 class="section-title">Centres d'intérêt</h4>
+                <ul>
+                    <li>Musique</li>
+                    <li>Dessin</li>
+                    <li>Cinéma</li>
+                    <li>Sport</li>
+                    <li>Danse</li>
+                    <li>Tourisme</li>
+                    <li>Jeux vidéo</li>
+                </ul>
+
+                <h4 class="section-title">Contacts</h4>
+                <p><a href="https://wa.me/242065022195" target="_blank"><Label> </Label> <input type="discuter avec moi" name="text" placeholder="📱 WhatsApp direct"></a></p>
+                <p><a href="tel:‪+212691405001‬">📞 Appeler</a></p>
+                <p><a href="sms:‪+212691405001‬">✉ Envoyer un SMS</a></p>
+                <p><a href="mailto:guybenifouakas@gmail.com">📧 guybenifouakas@gmail.com</a><br>
+<a href="mailto:fguybeni@gmail.com">📧 fguybeni@gmail.com</a></p>
+                <p><a href="https://www.tiktok.com/@fgb.off6?_r=1&_t=ZN-93ftURDyCM2">Mon Tik-Tok</a></p>
+                <p><a href="https://www.instagram.com/fgb_officiel?igsh=MTcydDZtajV3bGdlMg%3D%3D&utm_source=qr">Mon Intagram</a></p>
+                <p><a href="https://youtube.com/@fgbofficiel1275?si=zfrs3xhrCvHG8n2O">Mon Youtube</a></p>
+                <p><a href="https://www.google.com/maps/place/Maarif,+Casablanca" target="_blank">📍 Adresse : Maarif</a></p>
+            </td>
+            <td>
+                <h4 class="section-title">FORMATION</h4>
+                <h5>Ingénierie en programmation informatique - IGA</h5><p>2025- en cours <br>Casablanca</p>
+                <h5>Développeur Web - CFA.i</h5><p>2025 <br>Brazzaville</p>
+                <h5>Informatique Bureautique - CFA.i</h5><p>2024 - 2025<br>Brazzaville</p>
+                <h5>Architecture & Bâtiment - ASAC</h5><p>2023 - 2024<br>Brazzaville</p>
+                <h5>Musique - Chez la petite Dodo</h5><p>2023 - 2024<br>Brazzaville</p>
+
+                <h4 class="section-title">DIPLÔMES</h4>
+                <h5>Certificat en Développeur Web - CFA.i</h5><P>2025 en 6 mois</P>
+                <h5>Certificat en Bureautique - CFA.i</h5><p>2024 en 3 mois</p>
+                <h5>Baccalauréat Général D - Anne Marie Javouhey</h5><p>2020 - 2023</p>
+                <h5>BEPC - Complexe Scolaire Tonton Parys</h5><p>2015 - 2020</p>
+                <h5>CEPE - Complexe Scolaire Tonton Parys</h5><p>2009 - 2015</p>
+
+                <h4 class="section-title">COMPÉTENCES INFORMATIQUES</h4>
+                <ul>
+                    <li>Word - 100%</li>
+                    <li>Excel - 80%</li>
+                    <li>Canva 80%</li>
+                    <li>PowerPoint 75%</li>
+                    <li>Publisher - 75%</li>
+                    <li>CapCut - 70%</li>
+                    <li>Visual Studio Code - 60%</li>
+                    <li>Home Design 3D - 50%</li>
+                    <li>Matlab - 40%</li>
+                    <li>ArchiCAD - 40%</li>
+                    <li>VMware Workstation Pro 25%</li>
+                    <li>Proteus 8 Professional 25%</li> 
+                    <li>Arduino IDE 25%</li>
+                </ul>
+
+                <h4 class="section-title">COMPÉTENCES LINGUISTIQUES</h4>
+                <h5>Français</h5>
+                <div class="skill-bar"><div class="skill-bar-fill fr">85%</div></div>
+                <h5>Lingala</h5>
+                <div class="skill-bar"><div class="skill-bar-fill li">40%</div></div>
+                <h5>Anglais</h5>
+                 <div class="skill-bar"><div class="skill-bar-fill en">25%</div></div>
+                <h5>Espagnol</h5>
+                <div class="skill-bar"><div class="skill-bar-fill es">15%</div></div>
+                <h5>Russe</h5>
+                <div class="skill-bar"><div class="skill-bar-fill ru">10%</div></div>
+                <h5>Arabe</h5>
+                <div class="skill-bar"><div class="skill-bar-fill ar">5%</div></div>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
